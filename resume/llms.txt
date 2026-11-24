@@ -19,3 +19,5 @@ Kevan Maxwell Davis is a software engineer with 20 years of experience spanning 
 - [Hercules](https://kmdavis.github.io/resume/hercules/index.md): AI product experiences, frontend architecture, and developer tools.
 - [Linear](https://kmdavis.github.io/resume/linear/index.md): Applied AI, agent workflows, and developer platforms.
 - [Netflix](https://kmdavis.github.io/resume/netflix/index.md): Applied AI, agentic developer tooling, and platforms.
+- [Tern](https://kmdavis.github.io/resume/tern/index.md): Agentic developer tooling, MCP, and applied AI.
+- [Scribd](https://kmdavis.github.io/resume/scribd/index.md): Agentic engineering, developer platforms, and technical leadership.

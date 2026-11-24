@@ -20,6 +20,8 @@ const pages = [
   { directory: 'linear', fallback: 'letter', prefix: '../' },
   { directory: 'netflix', fallback: 'letter', prefix: '../' },
   { directory: 'openai', fallback: 'letter', prefix: '../' },
+  { directory: 'scribd', fallback: 'letter', prefix: '../' },
+  { directory: 'tern', fallback: 'letter', prefix: '../' },
 ];
 
 function escapeAttribute(value) {
