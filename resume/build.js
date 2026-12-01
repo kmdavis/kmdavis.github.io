@@ -15,6 +15,7 @@ const pages = [
   { directory: 'agoda', fallback: 'a4', prefix: '../' },
   { directory: 'clickup', fallback: 'letter', prefix: '../' },
   { directory: 'customerio', fallback: 'letter', prefix: '../' },
+  { directory: 'github-copilot', fallback: 'letter', prefix: '../' },
   { directory: 'grafana', fallback: 'letter', prefix: '../' },
   { directory: 'hercules', fallback: 'letter', prefix: '../' },
   { directory: 'linear', fallback: 'letter', prefix: '../' },
