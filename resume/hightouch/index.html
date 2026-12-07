@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-chat-endpoint="https://chat-backend-iota-pearl.vercel.app/api/chat">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevan Maxwell Davis | Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering Resume</title>
+  <meta name="description" content="Kevan Maxwell Davis — Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering. Professional experience, technical skills, education, and selected accomplishments.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Kevan Maxwell Davis | Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering Resume">
+  <meta property="og:description" content="Kevan Maxwell Davis — Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering. Professional experience, technical skills, education, and selected accomplishments.">
+  <meta property="og:url" content="https://kmdavis.github.io/resume/hightouch/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kevan Maxwell Davis | Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering Resume">
+  <meta name="twitter:description" content="Kevan Maxwell Davis — Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering. Professional experience, technical skills, education, and selected accomplishments.">
+  <link rel="canonical" href="https://kmdavis.github.io/resume/hightouch/">
+  <link rel="alternate" type="text/markdown" title="Markdown résumé" href="./index.md">
+  <link rel="alternate" type="application/pdf" title="PDF résumé" href="./resume.pdf">
+  <link rel="describedby" type="text/markdown" href="/resume/llms.txt">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../chat.css">
+  <script defer src="../scripts.js"></script>
+  <script defer src="../chat.js"></script>
+</head>
+<body class="paper-letter" data-paper-fallback="letter">
+  <nav class="resume-controls flex flex-wrap justify-center gap-4 px-4 pt-3 font-sans text-sm font-semibold max-[720px]:justify-start print:hidden" aria-label="Resume formats"><a href="./resume.pdf">Download PDF</a><a href="./index.md">View Markdown</a></nav>
+  <main class="sheets flex flex-wrap justify-center gap-6 p-6 print:p-0 print:gap-0" aria-label="Resume" aria-describedby="resume-description">
+    <p id="resume-description" class="sr-only">Kevan Maxwell Davis — Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering. Professional experience, technical skills, education, and selected accomplishments.</p>
+    <article class="sheet" aria-label="Resume page 1">
+<h1>Kevan Maxwell Davis</h1>
+<p><strong>Staff Software Engineer | Agentic Developer Productivity, MCP &amp; Platform Engineering</strong></p>
+<p>Denver, Colorado, USA | <a href="mailto:i.am.kevan.davis@gmail.com">i.am.kevan.davis@gmail.com</a> | <a href="tel:+18177913542">817-791-3542</a> | <a href="https://linkedin.com/in/kevanmdavis">linkedin.com/in/kevanmdavis</a> | <a href="https://github.com/kmdavis">github.com/kmdavis</a></p>
+<h2>Profile</h2>
+<p>Hands-on Staff engineer with 20 years of experience building developer platforms, product software, and internal tools at Shopify, Handshake, and Gilt. I build with coding agents and build the interfaces they need: MCP tools, custom Pi extensions, multi-agent review workflows, and shared APIs. I'm interested in the next step beyond AI-tool adoption: making agents more effective through better context, reliable tool access, verification, and developer-facing experiences. Strong TypeScript/React foundation, pragmatic backend experience, and technical leadership through prototyping, collaboration, and mentoring.</p>
+<h2>Selected Engineering Work</h2>
+<h3>Agentic development workflows and code review | Shopify</h3>
+<ul>
+<li>Prototyped a <strong>multi-agent pull-request reviewer</strong> that classified changes, routed work to specialist reviewers, synthesized findings, and presented guided code tours and diagrams. Piloted with a small group of engineers; <strong>not a company-wide production rollout</strong>.</li>
+<li>Built <strong>Pi coding-agent extensions</strong> for multi-model safety decisions with human override, web-to-Markdown context retrieval, rich editing, attachments, and extension-rendered UI panes.</li>
+<li>Collaborated on <strong>Pi IDE</strong> interaction APIs for agent prompts, dialogs, and notifications, making agent requests and results easier for developers to inspect and control.</li>
+</ul>
+<h3>Shopp-E | Internal AI platform and agent-tool integrations | Shopify</h3>
+<ul>
+<li>Re-architected an existing multimodal application as an <strong>isomorphic TypeScript library using Vercel AI SDK</strong>, shared across a React web app, CLI, and <strong>MCP interfaces</strong> for employees and coding agents.</li>
+<li>Designed a model registry covering capabilities, provider limits, and costs; implemented fallbacks, asynchronous jobs, and polling for long-running generation. Reused integrations across image, video, speech, and music workflows.</li>
+<li>The platform generated <strong>100,000+ images</strong>, frequently <strong>1,000+ per day</strong> and occasionally <strong>2,000+</strong>; work received recognition from Shopify CEO Tobi Lütke.</li>
+</ul>
+<h3>Public, testable agent-tooling architecture | Portents</h3>
+<ul>
+<li>Built <strong><a href="https://github.com/kmdavis/portents">Portents</a></strong>, an early-stage open-source TypeScript toolkit extracted from a working Pi tabletop RPG extension. Agents call deterministic tools for auditable dice, maps, and state instead of inventing results.</li>
+<li>Designed seeded, traceable outputs; a shared source of truth for text and SVG rendering with equivalence tests; and portable Node/browser modules with storage-adapter conformance tests.</li>
+<li>Used automated platform-boundary checks and browser build checks to help keep the core usable across environments. <strong>Personal project, not broadly adopted.</strong></li>
+</ul>
+    </article>
+    <article class="sheet" aria-label="Resume page 2">
+<h3>Evaluation and human oversight for AI-generated changes | Shopify</h3>
+<ul>
+<li>Independently prototyped an AI-powered migration workflow for customized Liquid email templates, combining structural code edits, parsing, screenshot comparisons, a vision-model judge, and human review.</li>
+<li>Observed <strong>approximately 90% success on a small curated prototype benchmark</strong>. Led a <strong>six-engineer</strong> production-development effort involving Ruby backend orchestration; the project was canceled before launch, with no customer templates migrated.</li>
+<li>Focused on evidence of correctness rather than treating a model's plausible output as sufficient validation.</li>
+</ul>
+<h3>Developer platforms and cross-team product engineering | Shopify / Handshake</h3>
+<ul>
+<li>Co-designed the developer-facing React API for <strong>sandboxed Checkout UI Extensions prototypes</strong> with a Principal Engineer; foundational concepts informed Shopify's later production platform.</li>
+<li>Shipped Shopify Bundles experiences across Admin and checkout, including the first product-detail-page extension card; built Remix server-side aggregation joining Shopify Admin GraphQL with application data.</li>
+<li>Mentored junior engineers and an intern; helped modernize Handshake's wholesale commerce interfaces and self-service ordering flows.</li>
+</ul>
+<h2>Experience</h2>
+<p><strong>Shopify</strong> | Staff Software Engineer (2021–November 2026); Senior Software Engineer (May 2019–2021)</p>
+<p><strong>Handshake, acquired by Shopify</strong> | Senior Software Developer / Engineer (October 2014–May 2019)</p>
+<p><strong>Gilt Groupe</strong> | Web Developer → Senior Web Developer (April 2009–August 2014). Shared JavaScript libraries, frontend infrastructure, cart and checkout.</p>
+<p><strong>Earlier:</strong> Mindspark Interactive Networks; Tyler Technologies; University of Texas at Arlington AI Lab.</p>
+<h2>Technical Breadth</h2>
+<p><strong>Agentic engineering:</strong> Pi coding agents and extensions, MCP, multi-agent code review, context retrieval, model routing, human-in-the-loop evaluation, Vercel AI SDK, OpenAI/Anthropic/Gemini APIs.</p>
+<p><strong>Software and platforms:</strong> TypeScript, JavaScript, React, Remix, Node.js, Ruby on Rails, GraphQL, REST, PostgreSQL, MySQL, Prisma, Docker, Kubernetes, extensibility APIs.</p>
+<p><strong>Education:</strong> B.S., Computer Science, University of Texas at Arlington. <strong>Patent:</strong> Co-inventor, <a href="https://patents.google.com/patent/US11403658B1/en">U.S. 11,403,658</a> (2022).</p>
+    </article>
+  </main>
+</body>
+</html>

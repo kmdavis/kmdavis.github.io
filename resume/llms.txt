@@ -22,3 +22,5 @@ Kevan Maxwell Davis is a software engineer with 20 years of experience spanning 
 - [Tern](https://kmdavis.github.io/resume/tern/index.md): Agentic developer tooling, MCP, and applied AI.
 - [Scribd](https://kmdavis.github.io/resume/scribd/index.md): Agentic engineering, developer platforms, and technical leadership.
 - [GitHub Copilot](https://kmdavis.github.io/resume/github-copilot/index.md): AI code review, agentic developer tools, and platform architecture.
+- [Hightouch](https://kmdavis.github.io/resume/hightouch/index.md): Agentic developer productivity, MCP, and platform engineering.
+- [Bolt.new](https://kmdavis.github.io/resume/bolt-new/index.md): Applied AI, coding agents, and product architecture.

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-chat-endpoint="https://chat-backend-iota-pearl.vercel.app/api/chat">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevan Maxwell Davis | Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture Resume</title>
+  <meta name="description" content="Kevan Maxwell Davis — Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture. Professional experience, technical skills, education, and selected accomplishments.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Kevan Maxwell Davis | Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture Resume">
+  <meta property="og:description" content="Kevan Maxwell Davis — Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture. Professional experience, technical skills, education, and selected accomplishments.">
+  <meta property="og:url" content="https://kmdavis.github.io/resume/bolt-new/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kevan Maxwell Davis | Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture Resume">
+  <meta name="twitter:description" content="Kevan Maxwell Davis — Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture. Professional experience, technical skills, education, and selected accomplishments.">
+  <link rel="canonical" href="https://kmdavis.github.io/resume/bolt-new/">
+  <link rel="alternate" type="text/markdown" title="Markdown résumé" href="./index.md">
+  <link rel="alternate" type="application/pdf" title="PDF résumé" href="./resume.pdf">
+  <link rel="describedby" type="text/markdown" href="/resume/llms.txt">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../chat.css">
+  <script defer src="../scripts.js"></script>
+  <script defer src="../chat.js"></script>
+</head>
+<body class="paper-letter" data-paper-fallback="letter">
+  <nav class="resume-controls flex flex-wrap justify-center gap-4 px-4 pt-3 font-sans text-sm font-semibold max-[720px]:justify-start print:hidden" aria-label="Resume formats"><a href="./resume.pdf">Download PDF</a><a href="./index.md">View Markdown</a></nav>
+  <main class="sheets flex flex-wrap justify-center gap-6 p-6 print:p-0 print:gap-0" aria-label="Resume" aria-describedby="resume-description">
+    <p id="resume-description" class="sr-only">Kevan Maxwell Davis — Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture. Professional experience, technical skills, education, and selected accomplishments.</p>
+    <article class="sheet" aria-label="Resume page 1">
+<h1>Kevan Maxwell Davis</h1>
+<p><strong>Staff Software Engineer | Applied AI, Coding Agents &amp; Product Architecture</strong></p>
+<p>Denver, Colorado, USA | <a href="mailto:i.am.kevan.davis@gmail.com">i.am.kevan.davis@gmail.com</a> | <a href="tel:+18177913542">817-791-3542</a> | <a href="https://linkedin.com/in/kevanmdavis">linkedin.com/in/kevanmdavis</a> | <a href="https://github.com/kmdavis">github.com/kmdavis</a></p>
+<h2>Profile</h2>
+<p>Hands-on Staff engineer with 20 years of experience translating complex capabilities into products and developer platforms. Recent work spans <strong>production multimodal AI</strong>, multi-model architecture, agent tool interfaces, coding-agent interaction design, and AI-assisted code transformations. I enjoy shaping reusable technical foundations and making ambitious AI capabilities usable through thoughtful frontend and developer experiences. Deep TypeScript/React expertise, practical backend integration skills, and technical leadership through hands-on prototyping, collaboration, and mentoring.</p>
+<h2>Selected Engineering Work</h2>
+<h3>Shopp-E | Production multimodal AI platform | Shopify</h3>
+<ul>
+<li><strong>Re-architected an existing internal AI product</strong> into a shared, isomorphic <strong>TypeScript library using Vercel AI SDK</strong>, powering a React application, CLI, and <strong>MCP tools</strong> for employees and coding agents.</li>
+<li>Designed a <strong>multi-provider model registry</strong> representing capabilities, limits, and costs across model integrations; added provider fallbacks, async jobs, and polling for long-running video generation.</li>
+<li>Supported workflows for image, video, speech, and music without replicating model logic across product surfaces. The platform generated <strong>100,000+ images</strong>, often <strong>1,000+ daily</strong>, and received recognition from Shopify CEO Tobi Lütke.</li>
+</ul>
+<h3>Coding-agent interfaces and multi-agent workflows | Shopify</h3>
+<ul>
+<li>Developed <strong>Pi coding-agent extensions</strong> for fast multi-model safety judgments with human override, web-to-Markdown retrieval, rich editing, attachments, and extension UI panes.</li>
+<li>Collaborated on <strong>Pi IDE interaction APIs</strong> for agent prompts, dialogs, and notifications, focusing on keeping complex tool-driven interactions legible and controllable for developers.</li>
+<li>Prototyped a <strong>multi-agent code-review council</strong>: lightweight classifiers routed pull requests to specialist reviewers, combined findings, and produced guided PR tours and diagrams. Piloted with a small group; <strong>not a production-scale rollout</strong>.</li>
+</ul>
+<h3>AI-assisted code transformation and evaluation | Shopify</h3>
+<ul>
+<li>Independently devised a system to adapt customized <strong>Liquid email templates</strong> for new commerce features, combining structured code transformation with parsing, rendering, screenshot comparison, a vision-model judge, and human validation.</li>
+<li>Achieved <strong>approximately 90% success on a small curated prototype benchmark</strong> covering representative template types and merchant customizations; technical lead for a <strong>six-engineer</strong> production-development effort using Ruby backend orchestration.</li>
+<li>The project was <strong>canceled before launch</strong>; no merchant templates were migrated. Its validation loop informed a pragmatic approach to testing nondeterministic AI changes.</li>
+</ul>
+    </article>
+    <article class="sheet" aria-label="Resume page 2">
+<h3>Developer platform architecture and product delivery | Shopify</h3>
+<ul>
+<li>Co-designed the developer-facing React API for <strong>sandboxed Checkout UI Extensions prototypes</strong> with a Principal Engineer; foundational ideas informed Shopify's production extensibility architecture built by a separate team.</li>
+<li>Shipped <strong>Shopify Bundles</strong> experiences across Admin and checkout, including the first Admin product-detail-page extension card; worked with a Remix server layer aggregating Admin GraphQL and application data.</li>
+<li>Mentored engineers and helped navigate API design, architecture tradeoffs, and cross-team product requirements.</li>
+</ul>
+<h3>Portents | Open-source, AI-compatible tools</h3>
+<ul>
+<li>Built <strong><a href="https://github.com/kmdavis/portents">Portents</a></strong>, an early-stage TypeScript toolkit extracted from a working Pi tabletop RPG extension. It provides AI-driven experiences with deterministic, auditable dice, map generation, and structured operations.</li>
+<li>Designed reproducible, traceable outputs; a shared source for ASCII and SVG representations; and portable Node/browser modules with conformance and equivalence tests.</li>
+<li>Demonstrates an approach to <strong>safe tool use and verifiable outcomes</strong>. Early-stage personal project, not a widely deployed product.</li>
+</ul>
+<h2>Experience</h2>
+<p><strong>Shopify</strong> | Staff Software Engineer (2021–November 2026); Senior Software Engineer (May 2019–2021)</p>
+<p><strong>Handshake, acquired by Shopify</strong> | Senior Software Developer / Engineer (October 2014–May 2019). Modernized B2B commerce toward React; built storefront, catalog, and self-service ordering.</p>
+<p><strong>Gilt Groupe</strong> | Web Developer → Senior Web Developer (April 2009–August 2014). Shared frontend libraries and infrastructure, cart and checkout.</p>
+<p><strong>Earlier:</strong> Mindspark Interactive Networks; Tyler Technologies; University of Texas at Arlington AI Lab.</p>
+<h2>Technical Breadth</h2>
+<p><strong>AI and agents:</strong> Vercel AI SDK, Pi, MCP, multi-model/provider routing, OpenAI/Anthropic/Gemini APIs, asynchronous generation, tool interfaces, agent orchestration, human-in-the-loop and vision-based evaluation.</p>
+<p><strong>Engineering:</strong> TypeScript, JavaScript, React, Remix, Node.js, Ruby on Rails, GraphQL, REST, PostgreSQL, MySQL, Prisma, Docker, Kubernetes, developer APIs and UI extensibility.</p>
+<p><strong>Education:</strong> B.S., Computer Science, University of Texas at Arlington. <strong>Patent:</strong> Co-inventor, <a href="https://patents.google.com/patent/US11403658B1/en">U.S. 11,403,658</a> (2022).</p>
+    </article>
+  </main>
+</body>
+</html>

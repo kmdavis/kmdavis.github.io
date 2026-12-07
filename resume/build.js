@@ -13,11 +13,13 @@ const endpointAttribute = chatEndpoint
 const pages = [
   { directory: '', fallback: 'letter', prefix: '' },
   { directory: 'agoda', fallback: 'a4', prefix: '../' },
+  { directory: 'bolt-new', fallback: 'letter', prefix: '../' },
   { directory: 'clickup', fallback: 'letter', prefix: '../' },
   { directory: 'customerio', fallback: 'letter', prefix: '../' },
   { directory: 'github-copilot', fallback: 'letter', prefix: '../' },
   { directory: 'grafana', fallback: 'letter', prefix: '../' },
   { directory: 'hercules', fallback: 'letter', prefix: '../' },
+  { directory: 'hightouch', fallback: 'letter', prefix: '../' },
   { directory: 'linear', fallback: 'letter', prefix: '../' },
   { directory: 'netflix', fallback: 'letter', prefix: '../' },
   { directory: 'openai', fallback: 'letter', prefix: '../' },
